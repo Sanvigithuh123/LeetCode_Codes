@@ -1,6 +1,4 @@
 
-
-
 typedef struct {
     int q[100000];
     int front;
