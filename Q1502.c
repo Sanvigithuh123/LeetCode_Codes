@@ -5,7 +5,6 @@ int compare(const void *a, const void *b)
 
     return x - y;   
 }
-
 bool canMakeArithmeticProgression(int* arr, int arrSize) {
     qsort(arr, arrSize, sizeof(int), compare);
     int diff=arr[1]-arr[0];
