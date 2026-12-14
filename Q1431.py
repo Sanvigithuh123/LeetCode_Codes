@@ -9,4 +9,3 @@ class Solution:
                 a.append(False)
         return a
 
-        
