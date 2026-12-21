@@ -7,4 +7,3 @@ class Solution:
                     a.add(i)
         return list(a)
 
-        
